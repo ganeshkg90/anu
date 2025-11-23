@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Love 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(-45deg, #ff4b5c, #ff9a8b, #f6d365, #fda085);
+      background-size: 400% 400%;
+      animation: bg 10s ease infinite;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @keyframes bg {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    h1 {
+      margin-top: 50px;
+      color: #fff;
+      font-size: 3em;
+      text-shadow: 0 0 10px #ffb6c1, 0 0 20px #ff6b81, 0 0 40px #ff4b5c;
+      animation: glow 2s ease-in-out infinite alternate;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #ffb6c1, 0 0 20px #ff6b81;
+      }
+
+      to {
+        text-shadow: 0 0 20px #fff, 0 0 40px #ff4b5c;
+      }
+    }
+
+    .slider {
+      position: static;
+      width: 90%;
+      overflow: hidden;
+      border-radius: 25px;
+    }
+
+    .slide-track {
+      display: flex;
+      width: calc(280px * 14);
+      /* 7 images × 2 copies */
+      animation: scroll 40s linear infinite;
+    }
+
+    @keyframes scroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .slide {
+      position: relative;
+      width: 280px;
+      height: 400px;
+      flex-shrink: 0;
+      margin: 10px;
+      margin-bottom: 100px;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.5s ease;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .slide:hover {
+      transform: scale(1.05);
+    }
+
+    .note {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      font-size: 1.2em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.6s ease-in-out;
+      text-align: left;
+      padding: 15px;
+    }
+
+    .slide:hover .note {
+      opacity: 1;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: absolute;
+      bottom: -10px;
+      color: #ff6b81;
+      font-size: 20px;
+      opacity: 0.7;
+      animation: floatHearts 6s linear infinite;
+    }
+
+    @keyframes floatHearts {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .slide {
+        width: 220px;
+        height: 220px;
+      }
+
+      h1 {
+        font-size: 2em;
+      }
+    }
+
+    .message-container {
+      position: relative;
+      /* margin-top: 80px;  */
+      z-index: 1;
+      /* ensure it stays above background but below floating hearts if needed */
+    }
+
+    .message {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.2em;
+      color: #0c0a0a;
+
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+
+    .message span {
+      display: block;
+      opacity: 0;
+      margin: 10px 0;
+      transform: translateY(20px);
+      animation: appear 1s forwards;
+    }
+
+    @keyframes appear {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    .message span.glow {
+      text-shadow: 0 0 4px #fff, 0 0 10px #ff6b81, 0 0 20px #ff4b5c;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎂💖 Happy Birthday My Love 💖🎂</h1>
+
+  <div class="slider">
+    <div class="slide-track">
+
+      <!-- 7 unique slides -->
+      <div class="slide">
+        <img src="ag143.jpg" alt="Couple Photo 1">
+        <div class="note">You will always be my special person..!!! 🫂💋💞</div>
+      </div>
+
+      <div class="slide">
+        <img src="agg.jpg" alt="Couple Photo 2">
+        <div class="note">ಕನಸಿಗಾಗಿ ಮನಸ್ಸು ಮನಸಿಗಾಗಿ ಪ್ರೀತಿ.. <br>ಪ್ರೀತಿಗಾಗಿ ನೀನು ನಿನಗಾಗಿ ನಾನು..!!🫂✨</div>
+      </div>
+
+      <div class="slide">
+        <img src="ags.jpg" alt="Couple Photo 3">
+        <div class="note">You are the love I never knew I needed ❤️</div>
+      </div>
+
+      <div class="slide">
+        <img src="ag1.jpg" alt="Couple Photo 4">
+        <div class="note">ನಿನ್ನ ಜೊತೆ ಇದ್ದಾಗ ಸಿಗೋ ಖುಷಿ ಬೇರೆಲ್ಲೂ ಸಿಗಲ್ಲ...🫀😘💓</div>
+      </div>
+
+      <div class="slide">
+        <img src="ag6.jpg" alt="Couple Photo 5">
+        <div class="note">You are my forever and always 💍</div>
+      </div>
+
+      <div class="slide">
+        <img src="ags.jpg" alt="Couple Photo 6">
+        <div class="note">justtt wannaaa sayyyy thankyouuuu forrr beingggg innn myyyy lifeeeee, you'ree sooo0
+          specialll toooo meeeee 💋💫</div>
+      </div>
+
+      <div class="slide">
+        <img src="ag2.jpg" alt="Couple Photo 7">
+        <div class="note">You make ordinary moments extraordinary 🥰🌸</div>
+      </div>
+
+      <!-- Duplicate slides for infinite scroll -->
+      <div class="slide">
+        <img src="ag143.jpg" alt="Couple Photo 1">
+        <div class="note">ನಿನ್ನ ಜೊತೆ ಮಾತನಾಡೋಕೆ ಕಾರಣ ಬೇಡ… <br> ನಿನ್ನ ಧ್ವನಿ ಕೇಳೋದ್ರಲ್ಲೇ ನನಗೆ ಶಾಂತಿ ಸಿಗುತ್ತೆ 💞</div>
+      </div>
+
+      <div class="slide">
+        <img src="agg.jpg" alt="Couple Photo 2">
+        <div class="note">ನಿನ್ನೊಂದಿಗಿರುವ ಭಾವನೆಗೆ ಪದಗಳು ಸಾಲಲ್ಲ… ಹೃದಯವೇ ಹೇಳುತ್ತೆ ‘ಇದನ್ನೇ ಪ್ರೀತಿ’ ಅಂತ. ✨</div>
+      </div>
+
+      <div class="slide">
+        <img src="ags.jpg" alt="Couple Photo 3">
+        <div class="note">I don’t know how you did it… but I’m completely addicted to you❤️</div>
+      </div>
+
+      <div class="slide">
+        <img src="ag1.jpg" alt="Couple Photo 4">
+        <div class="note">didn’t plan to fall for you, but now you feel like a part of my daily life I can’t skip. 💓
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="ag2.jpg" alt="Couple Photo 5">
+        <div class="note">You are my forever and always 💍</div>
+      </div>
+
+      <div class="slide">
+        <img src="ag6.jpg" alt="Couple Photo 6">
+        <div class="note">Your eyes tell me everything I need to know 💫</div>
+      </div>
+
+      <div class="slide">
+        <img src="ags.jpg" alt="Couple Photo 7">
+        <div class="note">You make ordinary moments extraordinary 🌸</div>
+      </div>
+
+    </div>
+  </div>
+  <div class="message-container">
+    <div class="message" id="loveMessage">
+      <span>My love, every little thing about you makes me fall deeper for you 💖.</span>
+      <span>The way your eyes sparkle when you’re happy ✨, and even when you’re a little angry 😠, it makes you even
+        more beautiful 🌹.</span>
+      <span>Your cute gestures 🥰, your laughter 😂, and the way you care for me 🤗 make every moment unforgettable
+        💞.</span>
+      <span>I treasure the way we talk 💬, the way we sit together 🫂, the quiet times 🌙 and the silly moments 🤪 —
+        every second with you feels like magic ✨💖.</span>
+      <span>Our hearts are so perfectly in sync ❤️, and the bond we share is something I never knew I could feel with
+        anyone else 💕💫.</span>
+      <span>Simply put, being with you turns every ordinary day into a memory I want to keep forever 💖💋.</span>
+    </div>
+  </div>
+  <audio id="bgMusic" autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <script>
+    const music = document.getElementById('bgMusic');
+
+    music.volume = 0;
+    const playPromise = music.play();
+
+    if (playPromise !== undefined) {
+      playPromise
+        .then(() => {
+          let vol = 0;
+          const fadeIn = setInterval(() => {
+            if (vol < 1) {
+              vol += 0.01;
+              music.volume = vol;
+            } else clearInterval(fadeIn);
+          }, 100);
+        })
+        .catch(() => {
+          // Autoplay blocked: create stylish button
+          const btn = document.createElement('button');
+          btn.textContent = "Click to play music 🎵";
+          btn.style.position = 'fixed';
+          btn.style.top = '8px';
+          btn.style.left = '50%';
+          btn.style.transform = 'translateX(-50%)';
+          btn.style.padding = '12px 25px';
+          btn.style.fontSize = '16px';
+          btn.style.fontWeight = 'bold';
+          btn.style.background = 'rgba(255, 255, 255, 0)';
+          btn.style.border = '2px solid white';
+          btn.style.borderRadius = '12px';
+          btn.style.color = 'white';
+          btn.style.cursor = 'pointer';
+          btn.style.boxShadow = '0 0 5px white, 0 0 320px white';
+          btn.style.transition = '0.3s ease';
+
+          // hover effect
+          btn.addEventListener('mouseenter', () => {
+            btn.style.boxShadow = '0 0 25px white, 0 0 50px white';
+            btn.style.transform = 'translateX(-50%) scale(1.05)';
+          });
+          btn.addEventListener('mouseleave', () => {
+            btn.style.boxShadow = '0 0 15px white, 0 0 30px white';
+            btn.style.transform = 'translateX(-50%) scale(1)';
+          });
+
+          document.body.appendChild(btn);
+
+          btn.addEventListener('click', () => {
+            music.play();
+            btn.remove();
+            // fade in volume
+            let vol = 0;
+            const fadeIn = setInterval(() => {
+              if (vol < 1) {
+                vol += 0.01;
+                music.volume = vol;
+              } else clearInterval(fadeIn);
+            }, 100);
+          });
+        });
+    }
+    // Floating hearts effect
+    const createHeart = () => {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = ['💖', '💞', '💕', '💗', '🫂', '💋',][Math.floor(Math.random() * 6)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (15 + Math.random() * 25) + 'px';
+      heart.style.animationDuration = (4 + Math.random() * 4) + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 8000);
+    };
+    setInterval(createHeart, 300);
+    const lines = document.querySelectorAll('#loveMessage span');
+    lines.forEach((line, index) => {
+      line.style.animationDelay = `${index * 2}s`;
+      line.classList.add('glow');
+    });
+  </script>
+
+</body>
+
+</html>
